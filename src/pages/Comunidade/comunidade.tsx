@@ -1,3 +1,7 @@
+import Menu from '../../components/Menu/menu';
+import Footer from '../../components/Footer/footer';
+
+
 import { useEffect, useMemo, useState, type FormEvent } from "react";
 import "./comunidade.css";
 
@@ -82,6 +86,12 @@ export default function Comunidade() {
   }
 
   return (
+    
+            <>
+    
+            <Menu />
+    
+            
     <div className="comunidade">
       <header className="comunidade__cabecalho">
         <h1 className="comunidade__titulo">A Taverna do Prelude</h1>
@@ -182,5 +192,11 @@ export default function Comunidade() {
 
       <div className={`comunidade__aviso ${aviso ? "comunidade__aviso--visivel" : ""}`}>Recado pendurado!</div>
     </div>
-  );
+  
+        <Footer/>
+
+
+
+        </>
+    );
 }
