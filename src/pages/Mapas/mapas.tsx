@@ -13,7 +13,7 @@ import campoFloresta from "../../assets/Mapas/campo-floresta.png";
 import trilhaMontanhas from "../../assets/Mapas/trilha-montanhas.png";
 import campoMontanhas from "../../assets/Mapas/campo-montanhas.png";
 
-// Dados das regiões arrays/listas contendo objetos como nome, numero descrição etc
+
 const regioes = [
   {
     nome: "Vhaldrak",
@@ -46,13 +46,12 @@ const regioes = [
       "A trilha das Montanhas de Gelo é mais longa e possui menos acampamentos. Os heróis precisam planejar sua progressão até enfrentar Azrakar, o Rei Dragão Branco.",
   },
 ];
-// Componente principal da página Mapas
+
 export default function Mapas() {
-  // Função que representa a página Mapas
-  // O índice 0 corresponde à primeira região: Vhaldrak. sendo a inicial
-  const [regiaoSelecionada, setRegiaoSelecionada] = useState(0); //cria um estado que guarda as informaçoes da regiao selecionada
+  
+  const [regiaoSelecionada, setRegiaoSelecionada] = useState(0);
   const regiaoAtual = regioes[regiaoSelecionada];
-  //vai definir a estrutura de como vai ser exibida
+  
   return (
     <div className="pagina-mapas">
       <Menu />

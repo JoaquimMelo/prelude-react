@@ -14,7 +14,7 @@ interface Recado {
   autor: string;
   topico: Topico;
   mensagem: string;
-  data: string; // AAAA-MM-DD
+  data: string; // 
   brindes: number;
 }
 
@@ -51,7 +51,7 @@ export default function Comunidade() {
       localStorage.setItem("tv_posts", JSON.stringify(recados));
       localStorage.setItem("tv_liked", JSON.stringify(brindados));
     } catch {
-      /* storage indisponível */
+      
     }
   }, [recados, brindados]);
 
