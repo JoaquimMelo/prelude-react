@@ -3,31 +3,20 @@ import Menu from "../../components/Menu/menu.tsx";
 
 import "./sobrenos.css";
 
-// Troque os caminhos das fotos pelos arquivos reais do projeto
-// (ex.: colocar as imagens em src/assets/equipe/ ou public/img/equipe/)
+import renato from "../../assets/membros/renato.jpeg";
+import joakas from "../../assets/membros/joakas.jpeg";
+import nicolas from "../../assets/membros/nicolas.jpeg";
+import jhonny from "../../assets/membros/jhonny.jpeg";
+import kawa from "../../assets/membros/kawa.jpeg";
+import prado from "../../assets/membros/prado.jpeg";
+
 const equipe = [
-  { nome: "Renato Mandu", ra: "822212031", foto: "/img/equipe/renato.jpg" },
-  {
-    nome: "Joaquim Melo Moura",
-    ra: "822146970",
-    foto: "/img/equipe/joaquim.jpg",
-  },
-  { nome: "Nicolas Santos", ra: "822133364", foto: "/img/equipe/nicolas.jpg" },
-  {
-    nome: "Vinicius Moura Hosokawa",
-    ra: "822160076",
-    foto: "/img/equipe/vinicius-moura.jpg",
-  },
-  {
-    nome: "João Rafael Martins Florenzio",
-    ra: "822122396",
-    foto: "/img/equipe/joao.jpg",
-  },
-  {
-    nome: "Vinicius Prado de Souza",
-    ra: "822126008",
-    foto: "/img/equipe/vinicius-prado.jpg",
-  },
+  { nome: "Renato Mandu", ra: "822212031", foto: renato },
+  { nome: "Joaquim Melo Moura", ra: "822146970", foto: joakas },
+  { nome: "Nicolas Santos", ra: "822133364", foto: nicolas },
+  { nome: "Jhonny Alves", ra: "822122396", foto: jhonny },
+  { nome: "Kawa", ra: "822160076", foto: kawa },
+  { nome: "Prado", ra: "822150000", foto: prado },
 ];
 
 const tecnologias = ["HTML5", "CSS3", "JavaScript", "React"];

@@ -12,7 +12,7 @@ const iconesDosTipos: Record<string, string> = {
   Especial: "★",
 };
 
-// O Vite resolve os arquivos do JSON que já estão em src/assets/cartas.
+
 const imagens = import.meta.glob<string>(
   [
     "../../assets/cartas/Herois/*/*.png",
