@@ -8,6 +8,7 @@ import joakas from "../../assets/membros/joakas.jpeg";
 import nicolas from "../../assets/membros/nicolas.jpeg";
 import jhonny from "../../assets/membros/jhonny.jpeg";
 import kawa from "../../assets/membros/kawa.jpeg";
+import prado from "../../assets/membros/prado.jpeg";
 
 const equipe = [
   { nome: "Renato Mandu", ra: "822212031", foto: renato },
@@ -15,6 +16,7 @@ const equipe = [
   { nome: "Nicolas Santos", ra: "822133364", foto: nicolas },
   { nome: "Jhonny Alves", ra: "822122396", foto: jhonny },
   { nome: "Kawa", ra: "822160076", foto: kawa },
+  { nome: "Prado", ra: "822150000", foto: prado },
 ];
 
 const tecnologias = ["HTML5", "CSS3", "JavaScript", "React"];
